@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual env
+.venv/
+venv/
+env/
+ENV/
+.env/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Excel output folders (common outputs)
+sai_xlsx_output/
+sai_parsed_xlsx/
+
+# Python test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Mac / Windows hidden files
+*.swp
+*.swo
+
+# local config
+local_settings.py
+
+# logs
+*.log
